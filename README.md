@@ -16,14 +16,15 @@ Template de repositório para projetos de TCC.
   - Por exemplo, já existe um algortimo que faz isso. Mas nunca foi testado nos dados da UFSM.
 
 > [!IMPORTANT]
-> Sim, existem muitos estudos e artigos além de livros sobre o tema. É um tema relevante por ser pouco discutido comparado a sua relevância no mercado de trabalho (Bezerra, Damasceno e Teixeira, 2022).
+> Sim, existem muitos estudos e artigos além de livros sobre o tema.
+> É um tema relevante por ser pouco discutido comparado a sua relevância no mercado de trabalho (Bezerra, Damasceno e Teixeira, 2022).
 
 - [x] Escrever uma breve descrição do problema de pesquisa (5–10 linhas)
   - "Pretendo neste trabalho implementar um algoritmo para fazer tal coisa com estes dados..."
 
 > [!IMPORTANT]
->   Pretendo neste trabalho desenvolver uma extensão para o editor de código-fonte *Visual Studio Code*, voltada a linguagem JavaScript, a qual indicara em tempo real um conjunto delimitado de odores de códigoqueo usuario vem cometendo durante o desenvolvimento. Além de indicar visualmente, apartir de uma formatação no trecho de codigo o qual não esteja conforme as boas praticas, a extensão ultilizara de um mascote,o qualestará presente dentro de uma janela do editor, que ira apontar o porque de não ser legal oq o usuario ta fazendo além de indicar ao usuario o melhor caminho para corrigir e refatorar o código.  
->   A ideia principal do projeto é guiar o usuario pelo melhor caminho, sem fazer a autocorreção para o mesmo, incentivando o aprendizado do usuario, e ai que entra a função do mascote. Para não se tornarapenasuma extensão que aponta erros, o mascote vem como complemento no auxilio do aprendizado de forma que o usuario se sinta mais confortavel para corrigir e aprender. No estudo conduzido por Lester(1997) oautorenfatiza o efeito que um agente pedagogico animado, mesmo que pouco expressivo, causa na interação com o usuario, trazendo uma abordagem mais motivadora e acolhedora.
+>   Pretendo neste trabalho desenvolver uma extensão para o editor de código-fonte *Visual Studio Code*, voltada a linguagem JavaScript, a qual indicará em tempo real um conjunto delimitado de odores de código que o usuário vem cometendo durante o desenvolvimento. Além de indicar visualmente, a partir de uma formatação no trecho de código o qual não esteja conforme as boas práticas, a extensão utilizara de um mascote, o qual estará presente dentro de uma janela do editor, que irá apontar o porquê de não ser legal oq o usuário está fazendo além de indicar ao usuário o melhor caminho para corrigir e refatorar o código.  
+>   A ideia principal do projeto é guiar o usuário pelo melhor caminho, sem fazer a autocorreção para o mesmo, incentivando o aprendizado do usuário, e aí que entra a função do mascote. Para não se tornar apenas uma extensão que aponta erros, o mascote vem como complemento no auxílio do aprendizado de forma que o usuário se sinta mais confortável para corrigir e aprender. No estudo conduzido por Lester(1997) o autor enfatiza o efeito que um agente pedagógico animado, mesmo que pouco expressivo, causa na interação com o usuário, trazendo uma abordagem mais motivadora e acolhedora.
 
 - [x] Escolher entre 3 e 5 palavras-chave
 
@@ -39,9 +40,9 @@ Template de repositório para projetos de TCC.
 > Já existem extensões que indentificam odores, porém sem o intuito educativo
 > por exemplo: SonarQube for IDE, ESLint, CodeScene
 >
-> Também econtrei um projetos que tem a abordagem gamificada, exemplo CleanGame (BDTD/SBC), que visa a detecção e correcção de code-smells, porém não utiliza de agentes pedagogicos e nem roda em projetos reais
+> Também econtrei um projetos que tem a abordagem gamificada, exemplo CleanGame (BDTD/SBC), que visa a detecção e correcção de code-smells, porém não utiliza de agentes pedagógicos e nem roda em projetos reais
 >
-> Não encontrei nenhum que combine refatoração com agentes pedagogicos voltados ao auxilio na aprendizagem que funcionem em projetos reais
+> Não encontrei nenhum que combine refatoração com agentes pedagógicos voltados ao auxílio na aprendizagem que funcionem em projetos reais
 
 ### Pergunta de pesquisa
 
