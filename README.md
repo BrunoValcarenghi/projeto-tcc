@@ -7,31 +7,33 @@ Template de repositório para projetos de TCC.
 ### Definição do tema
 
 - [x] Escolher um tema de pesquisa
-  
-      Odores de codigo e refatoração
+
+> [!IMPORTANT]
+> Odores de codigo e refatoração
 
 - [x] Qual a relevância deste tema? Ele já foi proposto na literatura? **Ele já existe?**
   - Provavelmente quase tudo já foi proposto na literatura. É importante especializar o tema de maneira a cobrir algo que ainda não foi proposto
   - Por exemplo, já existe um algortimo que faz isso. Mas nunca foi testado nos dados da UFSM.
-  
-> [!NOTE]
+
+> [!IMPORTANT]
 > Sim, existem muitos estudos e artigos além de livros sobre o tema. É um tema relevante por ser pouco discutido comparado a sua relevância no mercado de trabalho (Bezerra, Damasceno e Teixeira, 2022).
 
 - [x] Escrever uma breve descrição do problema de pesquisa (5–10 linhas)
   - "Pretendo neste trabalho implementar um algoritmo para fazer tal coisa com estes dados..."
 
-> [!NOTE]
->   Pretendo neste trabalho desenvolver uma extensão para o editor de código-fonte *Visual Studio Code*, voltada a linguagem JavaScript, a qual indicara em tempo real um conjunto delimitado de odores de códigoqueo usuario vem cometendo durante o desenvolvimento. Além de indicar visualmente, apartir de uma formatação no trecho de codigo o qual não esteja conforme as boas praticas, a extensão ultilizara de um mascote,o qualestará presente dentro de uma janela do editor, que ira apontar o porque de não ser legal oq o usuario ta fazendo além de indicar ao usuario o melhor caminho para corrigir e refatorar o código. 
+> [!IMPORTANT]
+>   Pretendo neste trabalho desenvolver uma extensão para o editor de código-fonte *Visual Studio Code*, voltada a linguagem JavaScript, a qual indicara em tempo real um conjunto delimitado de odores de códigoqueo usuario vem cometendo durante o desenvolvimento. Além de indicar visualmente, apartir de uma formatação no trecho de codigo o qual não esteja conforme as boas praticas, a extensão ultilizara de um mascote,o qualestará presente dentro de uma janela do editor, que ira apontar o porque de não ser legal oq o usuario ta fazendo além de indicar ao usuario o melhor caminho para corrigir e refatorar o código.  
 >   A ideia principal do projeto é guiar o usuario pelo melhor caminho, sem fazer a autocorreção para o mesmo, incentivando o aprendizado do usuario, e ai que entra a função do mascote. Para não se tornarapenasuma extensão que aponta erros, o mascote vem como complemento no auxilio do aprendizado de forma que o usuario se sinta mais confortavel para corrigir e aprender. No estudo conduzido por Lester(1997) oautorenfatiza o efeito que um agente pedagogico animado, mesmo que pouco expressivo, causa na interação com o usuario, trazendo uma abordagem mais motivadora e acolhedora.
 
 - [x] Escolher entre 3 e 5 palavras-chave
 
+> [!IMPORTANT]
 >Code Smells, Refatoração, Aprendizado, Agentes Pedagógicos
 
 - [x] Fazer uma busca preliminar no Google Scholar se já não existe algo muito parecido com o que está sendo proposto
   - [x] Caso já exista algo muito parecido, pensar em como propor algo um pouco diferente, mas inovador
 
-> [!NOTE]
+> [!IMPORTANT]
 > Encontrei muito conteudo parecido
 >
 > Já existem extensões que indentificam odores, porém sem o intuito educativo
