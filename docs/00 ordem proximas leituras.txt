@@ -1,0 +1,7 @@
+PROXIMAS LEITURAS
+3. Baylor e Ryu (2003) - The Effects of Image and Animation [Agentes Pedagogicos]
+5. dos Santos et al. (2019) - CleanGame [Code Smells / Trabalho Relacionado]
+6. Baylor e Kim (2005) - Simulating Instructional Roles Through Pedagogical Agents [Agentes Pedagogicos]
+7. Wood, Bruner e Ross (1976) - The Role of Tutoring in Problem Solving [Pedagogia / Scaffolding]
+8. Ryu e Baylor (2005) - The Psychometric Structure of Pedagogical Agent Persona [Agentes Pedagogicos]
+9. Schroeder, Adesope e Gilbert (2013) - How Effective are Pedagogical Agents for Learning? [Agentes Pedagogicos]
